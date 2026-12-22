@@ -1,0 +1,15 @@
+MEDSEARCH - GUIDE DE DEMARRAGE
+
+1. Ouvrir PowerShell dans le dossier Medical_IR_Project_Final.
+2. Installer les dependances : py -m pip install -r requirements.txt
+3. Installer le modele francais spaCy : py -m spacy download fr_core_news_md
+4. Placer les fichiers .txt du corpus officiel dans data/corpus/.
+5. Lancer lancer_projet.bat. Le script construit l'index puis demarre Streamlit.
+6. Ouvrir l'adresse locale affichee (generalement http://localhost:8501).
+
+IMPORTANT :
+- document_demo_ventilation_mecanique.txt est un exemple pedagogique fictif.
+- Utilisez le corpus officiel du professeur pour le rendu final.
+- Les statistiques sont calculees depuis l'index, pas inventees.
+- Le moteur implemente actuellement BM25 (pas TF-IDF).
+- Application pedagogique de recherche documentaire, pas un outil de diagnostic.
